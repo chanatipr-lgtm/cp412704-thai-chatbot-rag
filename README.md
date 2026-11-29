@@ -1,6 +1,8 @@
 # cp412704-thai-chatbot-rag
 why github bro
 
+Local Thai chatbot with RAG - CP412704 AI Workshop II, KKU
+
 # Local Thai Chatbot with RAG
 CP412704 AI Workshop II, KKU
 
